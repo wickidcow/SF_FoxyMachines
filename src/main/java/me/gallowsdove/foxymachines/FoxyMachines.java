@@ -38,6 +38,7 @@ public class FoxyMachines extends AbstractAddon {
     @SneakyThrows
     public void enable() {
         instance = this;
+        getLogger().info("✦ 🦊 Loading FoxyMachines... ✦ | Original FoxyMachines by GallowsDove | Maintained by wickidcow");
 
         Events.registerListener(new ChunkLoadListener());
         Events.registerListener(new ChunkLoaderListener());
